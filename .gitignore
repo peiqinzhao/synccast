@@ -1,0 +1,12 @@
+.build/
+.build-*/
+build/
+*.xcodeproj
+.DS_Store
+.swiftpm/
+
+# Loose screenshots dropped into the folder (curated ones live in docs/images/).
+Screenshot*.png
+
+# Machine-specific notes for people and agents working on this checkout.
+CLAUDE.local.md
