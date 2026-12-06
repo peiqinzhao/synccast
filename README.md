@@ -43,8 +43,13 @@ what has and has not been tried.
 
 - Chromecast / Google Cast.
 - SyncCast Satellite for iPhone or iPad.
-- Video / lip-sync compensation (the delay that keeps speakers in sync is not reported to video
-  players).
+- Video / lip-sync compensation in the app. The building block exists but is not wired in: an
+  experimental virtual output device (`Drivers/VirtualOutput`, see
+  [`docs/virtual-output.md`](docs/virtual-output.md)) that reports SyncCast's delay to video
+  players. Installed by hand on macOS 15 and told the delay with `driver-probe`, it made Safari
+  and Chrome delay their picture to match the speakers (Chrome only after it had reopened its
+  audio output). SyncCast itself does not select or drive the device yet. The driver is strictly
+  opt-in: nothing builds or installs it unless you run its scripts yourself.
 - An AirPlay 2 receiver in Satellite (it is a classic AirPlay receiver).
 
 **Not verified**
